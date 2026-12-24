@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #faf9f5;
+    color: #1a1918;
+  }
+
+  .font-serif-display {
+    font-family: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  }
+
+  a:focus,
+  button:focus {
+    outline: none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid rgba(217, 119, 87, 0.45);
+    outline-offset: 2px;
+  }
+}
